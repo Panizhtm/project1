@@ -1,0 +1,85 @@
+.wonderful {
+  width: 1320px;
+  height: 110px;
+  background-color: #ebeeed;
+  margin: 10px auto;
+  border-radius: 18px;
+  display: flex;
+
+  .wonderful-right {
+    width: 45%;
+    height: 100%;
+    margin-left: auto;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    column-gap: 30px;
+    a {
+      text-decoration: none;
+    }
+    .wonderful-discount {
+      color: white;
+      font-size: 15px;
+      font-family: var(--font);
+      font-family: var(--font-numbers);
+      background-color: #029a49;
+      border-radius: 999px;
+      justify-content: center;
+      align-items: center;
+      display: inline-block;
+      padding: 4px 12px;
+    }
+  }
+  .wonderful-left {
+    width: 50%;
+    height: 100%;
+    gap: 3px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    margin-right: 30px;
+    .wonderful-left-items {
+      justify-content: center;
+      align-items: center;
+      padding-left: 10px;
+      position: relative;
+      justify-content: space-evenly;
+      img {
+        width: 65px;
+        height: 65px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      span {
+        background-color: #d32f2f;
+        border-radius: 10px;
+        padding: 0 5px;
+        font-size: 13px;
+        font-family: var(--font-numbers);
+        color: white;
+        position: absolute;
+        bottom: -1px;
+        left: 80%;
+        transform: translateX(-50%);
+      }
+    }
+  }
+  .wonderful-100 {
+   
+    align-items: center;
+    gap: 3px;
+    display: flex;
+    background-color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 999px;
+    a {
+      text-decoration: none;
+      color: #029a49;
+      font-family: var(--font);
+      font-family: var(--font-numbers);
+      font-size: 14px;
+    }
+  }
+}

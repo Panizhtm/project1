@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  width: 100%;
+}
+:root {
+  --font: dirooz;
+  --font-numbers: yekan;
+}
+@font-face {
+  font-family: dirooz;
+  src: url("../fonts/Dirooz.eot"), url("../fonts/Dirooz.ttf"),
+    url("../fonts/Dirooz.woff"), url("../fonts/Dirooz.woff2");
+}
+@font-face {
+  font-family: yekan;
+  src: url("../fonts/BYekan.eot"), url("../fonts/BYekan.ttf"),
+    url("../fonts/BYekan.woff"), url("../fonts/BYekan.woff2");
+}
+html,
+body {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+.swiper-button-prev,
+.swiper-rtl .swiper-button-next {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: 50%;
+  outline: 1px solid lightgray;
+}
+.swiper-button-prev:after,
+.swiper-rtl .swiper-button-next:after {
+  font-size: 12px;
+  font-weight: bold;
+  color: gray;
+}
+.swiper-button-disabled {
+  display: none;
+}

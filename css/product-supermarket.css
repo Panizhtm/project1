@@ -1,0 +1,223 @@
+.product-supermarket{
+  width: 100%;
+  height: 435px;
+  display: flex;
+  margin-top: 90px;
+  justify-content: center;
+  .product-center-supermarket {
+    width: 1320px;
+    height: 100%;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    .product-center-text-supermarket {
+      display: flex;
+      font-family: var(--font);
+      font-size: 15px;
+      align-items: center;
+      text-align: center;
+      justify-content: space-between;
+      margin: 20px 20px;
+      a{
+        text-decoration: none;
+        color: #19BFD3;
+        font-size: 14px;
+      }
+    }
+    .swiper {
+      width: 100%;
+      height: 90%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .swiper-supermarket-slide-product-item2{
+          width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        background-color: white;
+        position: relative;
+        .swiper-supermarket-slide-product-item-images{
+         position: relative;
+         display: inline-block;
+          .swiper-supermarket-slide-product-item-one{
+          width: 150px;
+          height: 150px;
+          display: block;
+          margin:0px 20px;
+          margin-top: 40px;
+        }
+        .plus-icon{
+           width: 25.6px;
+          height: 25.6px;
+          border: 1px solid #05BA58;
+          border-radius: 50%;
+          background-color: white;
+          top: 80%;
+          left: 85%;
+          transform: translate(-50%, -50%);
+          position: absolute;
+        }
+        }
+       
+        p {
+          font-size: 13px;
+          font-family: var(--font);
+          a{
+            text-decoration: none;
+            color: #414266;
+          }
+        }
+        .discount-tuna{
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 50px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+           .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+         }
+        .discount{
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 50px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+           .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+         }
+         .discount-safaran{
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 70px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+           .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+         }
+         }
+      span {
+        width: 1px;
+        height: 530px;
+        background-color: #F0F0F1;
+        margin-top: 170px;
+      }
+    .swiper-slide img {
+      
+      width: 110px;
+      height: 110px;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 70px;
+      margin-left: 15px;
+    }
+    }
+     .box-supermarket-product{
+        width: 100%;
+        height: 100%;       
+        display: flex;
+        flex-direction: column;
+        transform: translatey(30%);
+        align-items: center;
+        margin:0 auto;
+        background-color: white;
+        border-radius: 16px;
+       }
+       .arrow{
+        color:#19BFD3;
+        outline: 2px solid #19BFD3;
+        border-radius: 50%;
+        font-size: bold;
+        margin-bottom: 20px;
+       }
+       .text{
+        font-size: 16px;
+        font-family: var(--font);
+        a{
+          text-decoration: none;
+           color: rgb(84, 83, 83);
+        }
+       }
+  }
+}
+.border-product-supermarket-bottom {
+  border-bottom: 2px solid #029A49;
+  width: 70px;
+  margin-right: 20px;
+  white-space: nowrap;
+}

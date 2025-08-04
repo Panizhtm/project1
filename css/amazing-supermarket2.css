@@ -1,0 +1,569 @@
+.amazing-supermarket2 {
+  width: 100%;
+  height: 440px;
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  .amazing-center-supermarket2 {
+    width: 1300px;
+    height: 90%;
+    background-color: #F4F4F4;
+    padding: 15px 3px;
+    border-radius: 16px;
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+    .swiper-slide {
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .swiper-slide-start{
+        width: 100%;
+        height: 100%;
+        background-color: #F4F4F4;
+        padding: 20px 25px;
+        .swiper-supermarket-slide-start-first {
+          width: 120px;
+          height: 120px;
+          display: block;
+          margin: 10px auto;
+        }
+        
+        .swiper-supermarket-slide-start-second {
+          width: 124px;
+          height: 124px;
+          display: block;
+          margin: 30px auto;
+          gap: 30px;
+        }
+        a {
+          display: block;
+          font-family: var(--font);
+          font-size: 14px;
+          color: #1C7C54;
+          text-decoration: none;
+          margin-top: 30px;
+          p{
+            font-size: 22.5px;
+            font-weight: bold;
+            margin-right: 10px;
+            
+
+          }
+        }
+        .see-more{
+            text-align: center;
+            width: 120px;
+            padding: 10px 5px;
+            margin-right: 10px;
+            margin-top:20px;
+          }
+      }
+      .swiper-supermarket-slide-amazing-item{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        background-color: white;
+        position: relative;
+        .swiper-supermarket-slide-amazing-item-images{
+         position: relative;
+         display: inline-block;
+          .swiper-supermarket-slide-amazing-item-one{
+          width: 150px;
+          height: 150px;
+          display: block;
+          margin: 10px 20px;
+        }
+        .plus-icon{
+           width: 25.6px;
+          height: 25.6px;
+          border: 1px solid #05BA58;
+          border-radius: 50%;
+          background-color: white;
+          top: 80%;
+          left: 85%;
+          transform: translate(-50%, -50%);
+          position: absolute;
+        }
+        }
+        .swiper-supermarket-slide-amazing-item-imageee{
+          width: 64px;
+          height: 14px;
+          margin-right: 10px ;
+          margin-top: 20px;
+        }
+        
+        p {
+          display: block;
+          font-size: 13px;
+          font-family: var(--font);
+          margin-top: 5px auto;
+          padding-right: 6px;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          box-orient: vertical;
+          -webkit-line-clamp: 2;
+          line-clamp: 2;
+          overflow: hidden;
+          
+          a{
+            text-decoration: none;
+            color: #414266;
+          }
+        }
+        .discount{
+          width: 100%;
+          height: 30px;
+          padding: 0 10px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 5px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 17px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            
+            img {
+              width: 16px;
+              height: 16px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: rgb(255, 255, 255);
+            font-size: 15px;
+          }
+        }
+        .discount-safaran {
+          width: 100%;
+          height: 30px;
+          padding: 0 10px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 30px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 17px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            
+            img {
+              width: 16px;
+              height: 16px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: rgb(255, 255, 255);
+            font-size: 15px;
+          }
+        }
+        .price {
+          font-family: var(--font-numbers);
+          text-align: left;
+          padding-top: 10px;
+          display: inline-block;
+          width: 100%;
+          text-decoration: line-through;
+          transform: translateX(30px);
+          font-size: 14px;
+          color: rgb(179, 179, 179);
+        }
+        .clock {
+          display: flex;
+          width: 80%;
+          margin: 20px auto;
+          direction: ltr;
+          gap: 2px;
+          .hours,
+          .minutes,
+          .seconds {
+            background-color: white;
+            color: #F0485D;
+            border-radius: 5px;
+            font-family: var(--font-numbers);
+            font-size: 13px;
+          }
+          .colon {
+            color: #F0485D;
+            font-size: 19px;
+          }
+        }
+      }
+      .swiper-supermarket-slide-amazing-item2{
+          width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        background-color: white;
+        position: relative;
+        .swiper-supermarket-slide-amazing-item-images{
+         position: relative;
+         display: inline-block;
+          .swiper-supermarket-slide-amazing-item-one{
+          width: 150px;
+          height: 150px;
+          display: block;
+          margin: 10px 20px;
+        }
+        .plus-icon{
+           width: 25.6px;
+          height: 25.6px;
+          border: 1px solid #05BA58;
+          border-radius: 50%;
+          background-color: white;
+          top: 80%;
+          left: 85%;
+          transform: translate(-50%, -50%);
+          position: absolute;
+        }
+        }
+        .swiper-supermarket-slide-amazing-item-imageee{
+          width: 64px;
+          height: 14px;
+          margin-right: 10px ;
+          margin-top: 20px;
+        }
+        p {
+          display: block;
+          font-size: 12px;
+          font-family: var(--font);
+          margin-top: 5px auto;
+          padding-right: 6px;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          box-orient: vertical;
+          -webkit-line-clamp: 2;
+          line-clamp: 2;
+          overflow: hidden;
+          a{
+            text-decoration: none;
+            color: #414266;
+          }
+        }
+        .discount{
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 10px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+        }
+        .discount {
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 10px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+        }
+        .price {
+           font-family: var(--font-numbers);
+          text-align: left;
+          padding-top: 10px;
+          display: inline-block;
+          width: 100%;
+          text-decoration: line-through;
+          transform: translateX(20px);
+          font-size: 14px;
+          color: rgb(179, 179, 179);
+        }
+        .discount-safaran{
+          width: 100%;
+          height: 30px;
+          padding: 0 5px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 30px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+          
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            
+            img {
+              width: 17px;
+              height: 17px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 5px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+          }
+          .price {
+           font-family: var(--font-numbers);
+          text-align: left;
+          padding-top: 10px;
+          display: inline-block;
+          width: 100%;
+          text-decoration: line-through;
+          transform: translateX(20px);
+          font-size: 14px;
+          color: rgb(179, 179, 179);
+        }
+        }
+        .clock {
+          display: flex;
+          width: 80%;
+          margin: 20px auto;
+          direction: ltr;
+          gap: 2px;
+          .hours,
+          .minutes,
+          .seconds {
+            background-color: white;
+            color: #F0485D;
+            border-radius: 5px;
+            font-family: var(--font-numbers);
+            font-size: 13px;
+          }
+          .colon {
+            color: #F0485D;
+            font-size: 19px;
+          }
+        }
+      }
+      .swiper-supermarket-slide-amazing-item4{
+        width: 100%;
+        height: 100%;
+        border-radius: 10px;
+        background-color: white;
+        .swiper-supermarket-slide-amazing-item-images{
+         position: relative;
+         display: inline-block;
+          .swiper-supermarket-slide-amazing-item-one{
+          width: 150px;
+          height: 150px;
+          display: block;
+          margin: 10px 20px;
+        }
+        .plus-icon{
+           width: 25.6px;
+          height: 25.6px;
+          border: 1px solid #05BA58;
+          border-radius: 50%;
+          top: 80%;
+          left: 85%;
+          transform: translate(-50%, -50%);
+          position: absolute;
+        }
+        }
+        .swiper-supermarket-slide-amazing-item-imageee{
+          width: 64px;
+          height: 14px;
+          margin-right: 10px ;
+          margin-top: 20px;
+        }
+        p {
+          display: block;
+          font-size: 12px;
+          font-family: var(--font);
+          margin-top: 5px auto;
+          padding-right: 6px;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          box-orient: vertical;
+          -webkit-line-clamp: 2;
+          line-clamp: 2;
+          overflow: hidden;
+          a{
+            text-decoration: none;
+            color: #414266;
+          }
+        }
+        .discount-safaran {
+          width: 100%;
+          height: 30px;
+          padding: 0 10px;
+          display: flex;
+          flex-direction: row-reverse;
+          align-items: center;
+          justify-content: space-between;
+          margin-top: 25px;
+          box-sizing: border-box;
+          overflow-wrap: break-word;
+
+          .discount-price {
+            display: flex;
+            align-items: center;
+            flex-flow: row-reverse wrap;
+            font-family: var(--font-numbers);
+            font-size: 15px;
+            padding-bottom: 20px;
+            margin-top: 37px;
+            
+            img {
+              width: 16px;
+              height: 16px;
+            }
+          }
+          .discount-number {
+            font-family: var(--font-numbers);
+            padding: 0 3px;
+            background-color: #de314e;
+            border-radius: 15px;
+            color: whitesmoke;
+            font-size: 15px;
+            margin-top: 10px;
+          }
+        }
+        .price {
+         font-family: var(--font-numbers);
+          text-align: left;
+          padding-top: 5px;
+          display: inline-block;
+          width: 100%;
+          text-decoration: line-through;
+          transform: translateX(20px);
+          font-size: 14px;
+          color: rgb(179, 179, 179);
+          margin-top: 10px;
+        }
+        .clock {
+          display: flex;
+          width: 80%;
+          margin:20px auto;
+          direction: ltr;
+          gap: 1px;
+          .hours,
+          .minutes,
+          .seconds {
+            background-color: white;
+            color: #F0485D;
+            border-radius: 5px;
+            font-family: var(--font-numbers);
+            font-size: 13px;
+          }
+          .colon {
+            color: #F0485D;
+            font-size: 19px;
+          }
+        }
+      }
+       .box-supermarket{
+        width: 100%;
+        height: 100%;       
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 50px auto;
+        background-color: white;
+        border-radius: 16px;
+       }
+       .arrow{
+        color:#19BFD3;
+        outline: 2px solid #19BFD3;
+        border-radius: 50%;
+        font-size: bold;
+        margin-bottom: 20px;
+       }
+       .text{
+        font-size: 16px;
+        font-family: var(--font);
+        a{
+          text-decoration: none;
+           color: rgb(84, 83, 83);
+        }
+       }
+        }
+      }
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  
